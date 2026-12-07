@@ -1,12 +1,13 @@
 <div align="center">
 
-Hi, I'm Charanguru 👋 Full Stack Developer | Backend Enthusiast | MERN Stack Developer | AI Explorer
+👋 Hey there, I'm Charanguru!
+💻 Full Stack Developer | Tech Enthusiast | AI Explorer
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Creating+Modern+Frontend+Experiences;Exploring+AI+Agents+%26+Automation;Turning+Ideas+Into+Reality" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;MERN+Stack+Enthusiast;Building+Scalable+Web+Applications;Exploring+AI+Agents+%26+Automation;Always+Learning+Something+New!" />
 
-!GitHub
+Turning ideas into interactive digital experiences.
 
-Building complete web applications with powerful backend systems and intuitive frontend experiences.
+![GitHub](https://img.shields.io/badge/GitHub-0CHARANGURU-181717?style=for-the-badge&logo=github)
 
 </div>
 
@@ -33,9 +34,10 @@ Technologies & Concepts
 Node.js — Server-side JavaScript runtime and backend application development. Express.js — API development, routing, middleware, and server architecture. Python — Backend development, scripting, and automation. REST APIs — Designing and integrating structured APIs. GraphQL — Flexible API queries and data communication. WebSockets — Real-time, bidirectional communication. Authentication & Authorization — User authentication and access management. Backend Architecture — Modular development, reusable components, and maintainable code.
 
 <p>
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express.js-FFFFFF?style=for-the-badge&logo=express&logoColor=black" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+
+<img src="https://img.shields.io/badge/REST%20APIs-02569B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white" />
+<img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge" />
 </p>
 
 🗄️ Databases, ORM & ODM
@@ -105,7 +107,9 @@ I enjoy experimenting with new technologies and transforming ideas into real-wor
 
 <div align="center">
 
-!Explore Repositories
+![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)
+
+</div>
 
 </div>
 
