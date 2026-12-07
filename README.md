@@ -1,11 +1,10 @@
 <div align="center">
 
-Hi, I'm Charanguru 👋
-Full Stack Developer | Backend Enthusiast | MERN Stack Developer | AI Explorer
+Hi, I'm Charanguru 👋 Full Stack Developer | Backend Enthusiast | MERN Stack Developer | AI Explorer
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Backend+Systems;Creating+Modern+Frontend+Experiences;Exploring+AI+Agents+%26+Automation;Turning+Ideas+Into+Reality" alt="Typing SVG" />
 
-![GitHub](https://img.shields.io/badge/GitHub-0CHARANGURU-181717?style=flat-square&logo=github)
+!GitHub
 
 Building complete web applications with powerful backend systems and intuitive frontend experiences.
 
@@ -17,16 +16,10 @@ I'm Charanguru, a passionate Full Stack Developer interested in building modern,
 
 My primary interest is backend development, where I enjoy designing application logic, developing APIs, managing databases, and creating reliable server-side architectures. I also enjoy frontend development and building responsive interfaces that provide smooth user experiences.
 
-⚙️ Building backend applications and scalable REST APIs.
-🚀 Working with Node.js, Express.js, and Python.
-🗄️ Managing databases using MongoDB and PostgreSQL.
-🔗 Working with TypeORM (ORM) and Mongoose (ODM).
-🎨 Developing responsive and interactive frontend applications.
-☁️ Integrating Cloudinary for cloud-based media management.
-🐳 Exploring Docker, containerization, and code quality.
-🤖 Exploring AI Agents, Agentic Workflows, and intelligent automation.
-"Great applications are built with powerful backends and beautiful frontends."
+⚙️ Building backend applications and scalable REST APIs. 🚀 Working with Node.js, Express.js, and Python. 🗄️ Managing databases using MongoDB and PostgreSQL. 🔗 Working with TypeORM (ORM) and Mongoose (ODM). 🎨 Developing responsive and interactive frontend applications. ☁️ Integrating Cloudinary for cloud-based media management. 🐳 Exploring Docker, containerization, and code quality. 🤖 Exploring AI Agents, Agentic Workflows, and intelligent automation. "Great applications are built with powerful backends and beautiful frontends."
+
 🛠️ Tech Stack & Technologies
+
 ⚙️ Backend Development
 
 My main area of interest is backend engineering. I enjoy developing the core functionality of applications, building APIs, managing server-side logic, and designing maintainable backend architectures.
@@ -37,14 +30,7 @@ My main area of interest is backend engineering. I enjoy developing the core fun
 
 Technologies & Concepts
 
-Node.js — Server-side JavaScript runtime and backend application development.
-Express.js — API development, routing, middleware, and server architecture.
-Python — Backend development, scripting, and automation.
-REST APIs — Designing and integrating structured APIs.
-GraphQL — Flexible API queries and data communication.
-WebSockets — Real-time, bidirectional communication.
-Authentication & Authorization — User authentication and access management.
-Backend Architecture — Modular development, reusable components, and maintainable code.
+Node.js — Server-side JavaScript runtime and backend application development. Express.js — API development, routing, middleware, and server architecture. Python — Backend development, scripting, and automation. REST APIs — Designing and integrating structured APIs. GraphQL — Flexible API queries and data communication. WebSockets — Real-time, bidirectional communication. Authentication & Authorization — User authentication and access management. Backend Architecture — Modular development, reusable components, and maintainable code.
 
 <p>
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
@@ -77,6 +63,7 @@ ODM — Object Document Mapping
 </p>
 
 Mongoose — MongoDB schemas, validation, middleware, and document management.
+
 🎨 Frontend Development
 
 I also enjoy creating modern, responsive, and user-friendly interfaces. My focus is on reusable components, clean layouts, interactive functionality, and seamless integration with backend services.
@@ -87,12 +74,8 @@ I also enjoy creating modern, responsive, and user-friendly interfaces. My focus
 
 Technologies & Concepts
 
-HTML5 & CSS3 — Semantic structure, layouts, and responsive styling.
-JavaScript & TypeScript — Interactive functionality and maintainable frontend logic.
-React.js — Component-based UI development and reusable components.
-Tailwind CSS — Utility-first styling and modern UI development.
-Bootstrap — Responsive layouts and ready-to-use UI components.
-API Integration — Connecting frontend applications with backend services.
+HTML5 & CSS3 — Semantic structure, layouts, and responsive styling. JavaScript & TypeScript — Interactive functionality and maintainable frontend logic. React.js — Component-based UI development and reusable components. Tailwind CSS — Utility-first styling and modern UI development. Bootstrap — Responsive layouts and ready-to-use UI components. API Integration — Connecting frontend applications with backend services.
+
 ☁️ Cloud, DevOps & Code Quality
 
 <p>
@@ -101,10 +84,8 @@ API Integration — Connecting frontend applications with backend services.
 <img src="https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqube&logoColor=white" />
 </p>
 
-Cloudinary — Image and media uploads, cloud storage, optimization, and delivery.
-Docker — Containerization and consistent development environments.
-Git & GitHub — Version control and project collaboration.
-SonarQube — Code quality analysis and maintainability.
+Cloudinary — Image and media uploads, cloud storage, optimization, and delivery. Docker — Containerization and consistent development environments. Git & GitHub — Version control and project collaboration. SonarQube — Code quality analysis and maintainability.
+
 💻 IDEs & Development Tools
 
 <p>
@@ -112,23 +93,19 @@ SonarQube — Code quality analysis and maintainability.
 <img src="https://img.shields.io/badge/Spyder%20IDE-FF0000?style=for-the-badge&logo=spyderide&logoColor=white" />
 </p>
 
-Visual Studio Code
-Jupyter Notebook
-Spyder IDE
+Visual Studio Code Jupyter Notebook Spyder IDE
+
 🤖 Currently Exploring
-AI Agents and Agentic Workflows
-AI-powered web applications
-Intelligent automation
-Advanced backend architectures
-Docker-based development workflows
-Software engineering and clean code practices
+
+AI Agents and Agentic Workflows AI-powered web applications Intelligent automation Advanced backend architectures Docker-based development workflows Software engineering and clean code practices
+
 🚀 Projects & Development
 
 I enjoy experimenting with new technologies and transforming ideas into real-world applications by combining backend functionality, database systems, and interactive frontend experiences.
 
 <div align="center">
 
-![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)
+!Explore Repositories
 
 </div>
 
@@ -136,13 +113,15 @@ I enjoy experimenting with new technologies and transforming ideas into real-wor
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=0CHARANGURU&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&rank_icon=github" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0CHARANGURU&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" />
+<a href="https://github.com/0CHARANGURU">
+<img height="165" src="https://streak-stats.demolab.com?user=0CHARANGURU&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" alt="GitHub Streak Stats" />
+</a>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=0CHARANGURU&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=818CF8&currStreakLabel=38BDF8" />
+<a href="https://github.com/0CHARANGURU">
+<img src="https://ghchart.rshah.org/0CHARANGURU" alt="GitHub Contribution Chart" />
+</a>
 
 </div>
 
@@ -150,7 +129,9 @@ I enjoy experimenting with new technologies and transforming ideas into real-wor
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=0CHARANGURU&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" />
+<a href="https://github.com/0CHARANGURU?tab=achievements">
+<img src="https://img.shields.io/badge/View_GitHub_Achievements-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Achievements" />
+</a>
 
 </div>
 
@@ -170,7 +151,18 @@ I enjoy experimenting with new technologies and transforming ideas into real-wor
 
 <div align="center">
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white) ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+<a href="https://github.com/0CHARANGURU" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</a>
+<a href="https://www.linkedin.com/in/charan-guru-xyz/" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+<a href="https://www.instagram.com/___.charan_xyz___/" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+</a>
+<a href="https://leetcode.com/u/charanguru474/" target="_blank">
+<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+</a>
 
 </div>
 
