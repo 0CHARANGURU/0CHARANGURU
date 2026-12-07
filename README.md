@@ -104,13 +104,13 @@ AI Agents and Agentic Workflows AI-powered web applications Intelligent automati
 🚀 Projects & Development
 
 I enjoy experimenting with new technologies and transforming ideas into real-world applications by combining backend functionality, database systems, and interactive frontend experiences.
-
-<div align="center">
 <a href="https://github.com/0CHARANGURU?tab=repositories">
-![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)
-</a>
-</div>
+<div align="center">
 
+![Explore Repositories](https://img.shields.io/badge/Explore_My_Repositories-181717?style=for-the-badge&logo=github)
+
+</div>
+</a>
 </div>
 
 📊 GitHub Analytics
