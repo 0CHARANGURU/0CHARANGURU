@@ -158,7 +158,11 @@ I enjoy experimenting with new technologies and transforming ideas into real-wor
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/0CHARANGURU/0CHARANGURU/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/0CHARANGURU/0CHARANGURU/output/github-contribution-grid-snake-dark.svg" />
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/0CHARANGURU/0CHARANGURU/output/github-contribution-grid-snake.svg" />
+<img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/0CHARANGURU/0CHARANGURU/output/github-contribution-grid-snake.svg" />
+</picture>
 
 </div>
 
@@ -166,7 +170,7 @@ I enjoy experimenting with new technologies and transforming ideas into real-wor
 
 <div align="center">
 
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white) ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white) ![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
 
 </div>
 
